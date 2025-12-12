@@ -9,12 +9,16 @@ import SwiftUI
 
 struct ContentView: View {
     
+    @State private var currentSelection = 2 // например, по умолчанию вкладка 2 (EmotionEnterView)
+    
+    @StateObject private var emotionDiaryViewModel = EmotionDiaryViewModel()
+    
     // сохраняем в UserDefaults значени выбора таб контроллера
     @AppStorage("tab") private var selection = 1
     
     @AppStorage("titleOn") private var titleOn: Bool = true
     
-    @State private var rowHeight: CGFloat = 50
+    @AppStorage("rowHeight") private var rowHeight = 50.0
     
     var body: some View {
             TabView(selection: $selection) {
@@ -25,9 +29,9 @@ struct ContentView: View {
                     .badge(1)
                     .tag(1) // Явно задаём тег
                 
-                HelloView()
+                EmotionEnterView(viewModel: emotionDiaryViewModel, selection: $selection, selectedDate: Date())
                     .tabItem {
-                        Label("Hello", systemImage: "hand.wave")
+                        Label("EQ", systemImage: "face.smiling")
                     }
                     .tag(2) // Явно задаём тег
                 
@@ -43,11 +47,13 @@ struct ContentView: View {
                     }
                     .tag(4) // Явно задаём тег
                 
-                TestView()
+                EmotionDiaryList(viewModel: emotionDiaryViewModel)
                     .tabItem {
-                        Label("Разные штучки", systemImage: "exclamationmark.square")
+                        Label(NSLocalizedString("eqDiaryTabName", comment: ""), systemImage: "exclamationmark.square")
                     }
                     .tag(5) // Явно задаём тег
+                
+//Em
             }
         
     }

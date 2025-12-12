@@ -1,0 +1,72 @@
+/* 
+  Localizable.strings
+  SwiftUIFirst
+
+  Created by Artem Apokin on 09.12.2025.
+  
+*/
+
+expectation = "Expectation";
+expectation_shade1 = "Interest";
+expectation_shade2 = "Anticipation";
+expectation_shade3 = "Alertness";
+expectation_longDescription = "The emotion of expectation is associated with anticipation and interest in future events, often accompanied by alertness.";
+
+joy = "Joy";
+joy_shade1 = "Serenity";
+joy_shade2 = "Joy";
+joy_shade3 = "Ecstasy";
+joy_longDescription = "Joy is a positive feeling expressed as serenity, happiness, and delight.";
+
+trust = "Trust";
+trust_shade1 = "Acceptance";
+trust_shade2 = "Trust";
+trust_shade3 = "Admiration";
+trust_longDescription = "Trust is characterized by acceptance and confidence in people or situations, evoking admiration and calm.";
+
+fear = "Fear";
+fear_shade1 = "Anxiety";
+fear_shade2 = "Fear";
+fear_shade3 = "Terror";
+fear_longDescription = "Fear is a reaction to threat, expressed in anxiety, worry, and sometimes terror in face of danger.";
+
+surprise = "Surprise";
+surprise_shade1 = "Confusion";
+surprise_shade2 = "Surprise";
+surprise_shade3 = "Amazement";
+surprise_longDescription = "Surprise is a brief emotion caused by unexpected events, often accompanied by confusion and amazement.";
+
+sadness = "Sadness";
+sadness_shade1 = "Sorrow";
+sadness_shade2 = "Sadness";
+sadness_shade3 = "Grief";
+sadness_longDescription = "Sadness is a feeling of loss or disappointment, manifested in sorrow and deep emotional grief.";
+
+displeasure = "Displeasure";
+displeasure_shade1 = "Boredom";
+displeasure_shade2 = "Displeasure";
+displeasure_shade3 = "Disgust";
+displeasure_longDescription = "Displeasure is expressed as boredom, irritation, and disgust towards unpleasant situations or objects.";
+
+anger = "Anger";
+anger_shade1 = "Annoyance";
+anger_shade2 = "Anger";
+anger_shade3 = "Rage";
+anger_longDescription = "Anger is a strong emotion arising from annoyance or injustice, which can escalate into rage.";
+
+shame = "Shame";
+shame_shade1 = "Embarrassment";
+shame_shade2 = "Shame";
+shame_shade3 = "Guilt";
+shame_longDescription = "Shame is related to feelings of guilt and embarrassment, arising from violation of social norms or personal expectations.";
+
+next_button = "Next";
+
+selectDateTimePickerComment = "Select date and time";
+selectTimePickerComment = "Select time";
+
+sliderValueReset = "Reset values";
+sliderInfoTitle = "Slider Information";
+sliderInfoDescription = "Current slider value:";
+
+eqDiaryTabName = "EQDiary";

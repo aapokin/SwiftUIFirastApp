@@ -7,13 +7,11 @@
 
 import SwiftUI
 
-import SwiftUI
-
 struct SettingsView: View {
     @Environment(\.colorScheme) var colorScheme
     
     @Binding var titleOn: Bool
-    @Binding var rowHeight: CGFloat
+    @Binding var rowHeight: Double
     
     // Локальное состояние для отслеживания, происходит ли сейчас изменение слайдера
     @State private var isChanging: Bool = false

@@ -10,7 +10,7 @@ import SwiftUI
 struct InfoView: View {
     
     var titleOn: Bool
-    var rowHeight: CGFloat
+    var rowHeight: Double
     
     var body: some View {
         NavigationView {

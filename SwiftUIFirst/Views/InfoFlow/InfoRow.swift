@@ -11,7 +11,7 @@ import SwiftUI
 
 struct InfoRow: View {
     let post: Post
-    let height: CGFloat
+    let height: Double
 
     var body: some View {
         HStack(spacing: 15) {
