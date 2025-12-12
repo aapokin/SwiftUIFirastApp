@@ -61,5 +61,5 @@ struct SuperHeroView: View {
 }
 
 #Preview {
-    HelloView()
+    SuperHeroView()
 }

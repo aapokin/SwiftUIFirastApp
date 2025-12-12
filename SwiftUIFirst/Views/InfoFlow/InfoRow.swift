@@ -11,6 +11,7 @@ import SwiftUI
 
 struct InfoRow: View {
     let post: Post
+    let height: Double
 
     var body: some View {
         HStack(spacing: 15) {
@@ -21,6 +22,7 @@ struct InfoRow: View {
                 .clipShape(RoundedRectangle(cornerRadius: 8))
                 .shadow(radius: 2)
             Text(post.title)
+                .frame(height: height)
                 .font(.headline)
                 .foregroundColor(.primary)
             Spacer()
@@ -31,7 +33,7 @@ struct InfoRow: View {
 
 struct InfoRow_Previews: PreviewProvider {
     static var previews: some View {
-        InfoRow(post: posts[0])
+        InfoRow(post: posts[0], height: 100)
             .previewLayout(.sizeThatFits)
             .padding()
     }

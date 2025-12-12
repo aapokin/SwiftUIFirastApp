@@ -1,0 +1,72 @@
+/* 
+  Localizable.strings
+  SwiftUIFirst
+
+  Created by Artem Apokin on 09.12.2025.
+  
+*/
+
+expectation = "Ожидание";
+expectation_shade1 = "Интерес";
+expectation_shade2 = "Ожидания";
+expectation_shade3 = "Настороженность";
+expectation_longDescription = "Эмоция ожидания связана с предвкушением и интересом к будущим событиям, часто сопровождается настороженностью.";
+
+joy = "Радость";
+joy_shade1 = "Безмятежность";
+joy_shade2 = "Радость";
+joy_shade3 = "Восторг";
+joy_longDescription = "Радость — положительное чувство, выражающееся в безмятежности, счастье и восторге от происходящего.";
+
+trust = "Доверие";
+trust_shade1 = "Принятие";
+trust_shade2 = "Доверие";
+trust_shade3 = "Восхищение";
+trust_longDescription = "Доверие характеризуется принятием и уверенностью в людях или ситуациях, вызывая восхищение и спокойствие.";
+
+fear = "Страх";
+fear_shade1 = "Тревога";
+fear_shade2 = "Страх";
+fear_shade3 = "Ужас";
+fear_longDescription = "Страх — реакция на угрозу, выражающаяся в тревоге, волнении и иногда ужасе перед возможной опасностью.";
+
+surprise = "Удивление";
+surprise_shade1 = "Растеряность";
+surprise_shade2 = "Удивление";
+surprise_shade3 = "Изумление";
+surprise_longDescription = "Удивление — кратковременная эмоция, вызванная неожиданными событиями, может сопровождаться растерянностью и изумлением.";
+
+sadness = "Печаль";
+sadness_shade1 = "Грусть";
+sadness_shade2 = "Печаль";
+sadness_shade3 = "Горе";
+sadness_longDescription = "Печаль — чувство утраты или разочарования, проявляющееся в грусти и глубоком эмоциональном горе.";
+
+displeasure = "Неудовольствие";
+displeasure_shade1 = "Скука";
+displeasure_shade2 = "Неудовольствие";
+displeasure_shade3 = "Отвращение";
+displeasure_longDescription = "Неудовольствие выражается скукой, раздражением и отвращением к неприятным ситуациям или объектам.";
+
+anger = "Злость";
+anger_shade1 = "Досада";
+anger_shade2 = "Злость";
+anger_shade3 = "Гнев";
+anger_longDescription = "Злость — сильная эмоция, возникающая при досаде или несправедливости, может перерасти в гнев.";
+
+shame = "Стыд";
+shame_shade1 = "Смущение";
+shame_shade2 = "Стыд";
+shame_shade3 = "Вина";
+shame_longDescription = "Стыд связан с ощущением вины и смущения, возникающим при нарушении социальных норм или собственных ожиданий.";
+
+next_button = "Далее";
+
+selectDateTimePickerComment = "Выберите дату и время";
+selectTimePickerComment = "Выберите время";
+
+sliderValueReset = "Сбросить значения";
+sliderInfoTitle = "Информация о слайдере";
+sliderInfoDescription = "Текущее значение слайдера:";
+
+eqDiaryTabName = "EQ дневник";

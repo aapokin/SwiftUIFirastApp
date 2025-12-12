@@ -8,20 +8,25 @@
 import SwiftUI
 
 struct InfoView: View {
+    
+    var titleOn: Bool
+    var rowHeight: Double
+    
     var body: some View {
         NavigationView {
             List(posts) { post in
                 NavigationLink(destination: InfoDetails(post: post)) {
-                    InfoRow(post: post)
+                    InfoRow(post: post, height: rowHeight)
                 }
             }
             .navigationTitle("Knowledge Base")
+            .navigationBarHidden(!titleOn) // скрываем панель, если titleOn == false
         }
     }
 }
 
 struct InfoView_Previews: PreviewProvider {
     static var previews: some View {
-        InfoView()
+        InfoView(titleOn: .random(), rowHeight: 100)
     }
 }
